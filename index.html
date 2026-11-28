@@ -89,6 +89,66 @@
 
     <div class="grid">
 
+      <!-- ================= Magic-Music ================= -->
+      <article class="card" data-repo="magicmusic">
+        <header class="card-head">
+          <img class="app-icon" src="assets/img/magicmusic-icon.png" alt="Magic-Music icon" width="256" height="256">
+          <div class="card-title">
+            <h2>Magic-Music</h2>
+            <p class="card-tagline">Multi-Engine Desktop Synthesizer, 6-Op Dexed FM, Surge XT, Vital, u-he, TAL & 24 Free Plugins Workstation.</p>
+            <p class="version" data-role="version">
+              <span class="version-badge" data-role="version-badge">Version 1.0.0</span>
+            </p>
+          </div>
+        </header>
+
+        <ul class="btn-row">
+          <!-- Option 1: Setup Installer -->
+          <li>
+            <a class="btn is-primary"
+               href="https://download.amsol.ca/magicmusic-setup-latest.zip"
+               data-asset="magicmusic-setup-latest.zip"
+               data-flavor="setup"
+               data-recommended="true">
+              <svg class="os-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4.6 10.4 3.6v7.6H3Zm0 14.8 7.4 1V12.8H3Zm9-15.9L21 2.2v9H12Zm0 17.4L21 21.8v-9H12Z"/></svg>
+              <span class="btn-text">
+                <span class="btn-label-row">
+                  <span class="btn-label"><span data-i18n="downloadSetup">Download Setup (Installer)</span> &mdash; Magic-Music</span>
+                  <span class="badge-tag" data-i18n="recommended">Recommended</span>
+                </span>
+                <span class="btn-meta" data-role="meta">Windows 10/11 &middot; 64-bit &middot; Setup Wizard ZIP (~105 MB)</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- Option 2: Portable Version -->
+          <li>
+            <a class="btn is-secondary"
+               href="https://download.amsol.ca/magicmusic-latest.zip"
+               data-asset="magicmusic-latest.zip"
+               data-flavor="portable">
+              <svg class="os-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+              <span class="btn-text">
+                <span class="btn-label-row">
+                  <span class="btn-label"><span data-i18n="downloadPortable">Download Portable</span> &mdash; Magic-Music</span>
+                  <span class="badge-tag is-portable" data-i18n="portableZip">Portable ZIP</span>
+                </span>
+                <span class="btn-meta" data-role="meta">Windows 10/11 &middot; 64-bit &middot; Standalone ZIP (~105 MB) &middot; No install required</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <details class="notes">
+          <summary data-i18n="notesAndFeatures">Installation notes &amp; Features</summary>
+          <div class="notes-body">
+            <p><strong>Option 1 &mdash; Windows Setup (Installer):</strong> Unzip <code>magicmusic-setup-latest.zip</code> and run <code>Magic-Music-Setup.exe</code>. Creates Desktop &amp; Start Menu shortcuts and registers in Windows Settings.</p>
+            <p><strong>Option 2 &mdash; Windows Portable:</strong> Unzip <code>magicmusic-latest.zip</code> anywhere (including a USB flash drive) and run <code>Magic-Music.exe</code> directly with zero installation.</p>
+            <p><strong>Key Features:</strong> Organized around the complete 9-Stage Sound-Generation Process: 5 Core Synthesis Engines (Virtual Analog, 6-Operator FM with 32 DX7 Algorithms, Wavetable & Spectral Warp, Sample-Based Synthesis, and 64-Partial Spectral Harmonic Synthesis); Dedicated Dexed DX7 Studio (Author: Pascal Gauthier / Digital Suburban) with 5 Factory 32-Voice .SYX Cartridges (160 voices), 4,104-byte .SYX Cartridge Load/Export, all 144 DX7 parameters, and Modern 24-bit / DX7 Mark I 12-bit / OPL 8-bit DAC engines; Integrated Flagship Synth Suite uniting Surge XT (Claes Johanson & Surge Synth Team — Dual Scenes A/B, 12 Oscillator Algorithms, 8 Filter Topologies, Scala .SCL Microtuning & Surge XT Rack CV Patch Bay), Vital (Matt Tytel — Text-to-Wavetable Speech Synthesizer, Spectral/Wave Warping & MPE XYZ), u-he & Zebralette (Urs Heckmann — 16-Slot Waveset Morphing, Spectral FX & 8-Node Vector MSEG), and TAL Software (Patrick Kunz — Emu II/Akai S1000/AM6070 Vintage DACs, Juno Chorus I/II & J-8 Voice Drift); plus 24 Free Open-Source Community Plugins with full Author Credits (Chris Johnson/Airwindows, Émilie Gillet/Mutable Instruments, Jatin Chowdhury/ChowDSP, Michael Willis/Dragonfly Reverb, Jezar/Freeverb, Vadim Filatov/OB-Xd, Frederik Siepe/Odin 2, Nasca Octavian Paul/ZynAddSubFX), Dual Filters, 3 DAHDSR Envelopes, 3 LFOs, 8 Macros, 16-Slot Mod Matrix, 12-Unit FX Rack, Arpeggiator, 16-Step Sequencer, Live Recorder, 44.1/48/96 kHz WAV Exporter, 6 Color Themes, and 5 Languages (EN, FR, AR, ES, DE).</p>
+          </div>
+        </details>
+      </article>
+
       <!-- ================= Magic Courier ================= -->
       <article class="card" data-repo="magiccourier">
         <header class="card-head">
@@ -746,6 +806,8 @@
             <tr><th scope="col">Package File</th><th scope="col">Flavor</th><th scope="col">Size</th><th scope="col">SHA-256 Checksum</th></tr>
           </thead>
           <tbody id="checksum-rows">
+            <tr><td><a href="https://download.amsol.ca/magicmusic-setup-latest.zip">magicmusic-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~105 MB</td><td class="digest">b15daf0ce762326576e723f7f93fad5881bc015fd55eb010ca11f7234c82aae9</td></tr>
+            <tr><td><a href="https://download.amsol.ca/magicmusic-latest.zip">magicmusic-latest.zip</a></td><td>Portable ZIP</td><td>~105 MB</td><td class="digest">cee6039cbd86af7bf2c117aefa0241630551ed64600aae2e8a4ef29b39345522</td></tr>
             <tr><td><a href="https://download.amsol.ca/magiccourier-setup-latest.zip">magiccourier-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~75.7 MB</td><td class="digest">0b430e6e97ed9d33a462c39ae47e7163bf99501ae7704c2164f666a68ac67964</td></tr>
             <tr><td><a href="https://download.amsol.ca/magiccourier-latest.zip">magiccourier-latest.zip</a></td><td>Portable ZIP</td><td>~75.5 MB</td><td class="digest">2e992f718d799b87f585f6c2f33f25635d78eca59a0408a33c1b6b44e7d6fdbd</td></tr>
             <tr><td><a href="https://download.amsol.ca/magicnorton-setup-latest.zip">magicnorton-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~80.1 MB</td><td class="digest">8f5df485081153f3a971c2c7b064180caa8268e3390c070368c158f68db4a827</td></tr>

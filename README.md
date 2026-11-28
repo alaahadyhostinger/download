@@ -8,6 +8,8 @@ Official distribution portal for **Advanced Management Solutions (AMSOL)** deskt
 
 | Application | Option / Flavor | OS | Download Package | SHA-256 Checksum |
 | :--- | :--- | :--- | :--- | :--- |
+| **Magic-Music** (`v1.0.0`) | **Setup (Installer)** | Windows 10/11 | [`magicmusic-setup-latest.zip`](https://download.amsol.ca/magicmusic-setup-latest.zip) (~105 MB) | `b15daf0ce762326576e723f7f93fad5881bc015fd55eb010ca11f7234c82aae9` |
+| **Magic-Music** (`v1.0.0`) | **Portable Version** | Windows 10/11 | [`magicmusic-latest.zip`](https://download.amsol.ca/magicmusic-latest.zip) (~105 MB) | `cee6039cbd86af7bf2c117aefa0241630551ed64600aae2e8a4ef29b39345522` |
 | **Magic Courier** (`v1.1.0`) | **Setup (Installer)** | Windows 10/11 | [`magiccourier-setup-latest.zip`](https://download.amsol.ca/magiccourier-setup-latest.zip) (~75.7 MB) | `0b430e6e97ed9d33a462c39ae47e7163bf99501ae7704c2164f666a68ac67964` |
 | **Magic Courier** (`v1.1.0`) | **Portable Version** | Windows 10/11 | [`magiccourier-latest.zip`](https://download.amsol.ca/magiccourier-latest.zip) (~75.5 MB) | `2e992f718d799b87f585f6c2f33f25635d78eca59a0408a33c1b6b44e7d6fdbd` |
 | **Magic-Norton** (`v1.0.0`) | **Setup (Installer)** | Windows 10/11 | [`magicnorton-setup-latest.zip`](https://download.amsol.ca/magicnorton-setup-latest.zip) (~80.1 MB) | `8f5df485081153f3a971c2c7b064180caa8268e3390c070368c158f68db4a827` |
