@@ -1,7 +1,7 @@
 {
   "portal": "download.amsol.ca",
   "publisher": "Advanced Management Solutions (https://amsol.ca)",
-  "updated": "2026-11-28",
+  "updated": "2026-12-02",
   "products": {
     "magicmusic": {
       "name": "Magic-Music",
@@ -20,7 +20,7 @@
         "size": 109834448,
         "sha256": "cee6039cbd86af7bf2c117aefa0241630551ed64600aae2e8a4ef29b39345522"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Multi-Engine Desktop Synthesizer, 6-Op Dexed FM, Surge XT, Vital, u-he, TAL & 24 Free Plugins Workstation."
     },
     "magiccourier": {
@@ -40,7 +40,7 @@
         "size": 79206531,
         "sha256": "2e992f718d799b87f585f6c2f33f25635d78eca59a0408a33c1b6b44e7d6fdbd"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Automated Gmail IMAP Courier Invoice PDF Harvester, Multi-Format PDF Parser, Auto-Scheduler & Excel Sync."
     },
     "magicnorton": {
@@ -60,7 +60,7 @@
         "size": 83828831,
         "sha256": "f21f46131fa0f5f5e96c7026d215c6851fd432b556eca49a8eb2f510742a84e1"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Advanced Dual-Pane Commander File Manager, SHA-256 Folder Compare, 4-Mode Sync & Batch Studio."
     },
     "magiclivecamera": {
@@ -80,7 +80,7 @@
         "size": 213430415,
         "sha256": "8937d3a7c6b670ff960e12f3774b1ff1e5bf2011db73866c24166a1cf8309241"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Ontario Multi-Camera Live Highway & Arterial Traffic Monitor with 1\u201316 Feed CCTV Video Wall."
     },
     "magicsudoku": {
@@ -100,7 +100,7 @@
         "size": 220429180,
         "sha256": "7aba2d3a61b8751e4a1254da4023e4fcafe7b0369010280b7cb75d718d997115"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Cognitive Logic & Chromatic Psychology Puzzle Suite with 6 AMS Themes, 16 MBTI Palettes & Symbol Modes.",
       "android": {
         "url": "https://download.amsol.ca/magicsudoku-android-latest.apk",
@@ -127,7 +127,7 @@
         "size": 69961558,
         "sha256": "1e58ad5ca8dc8e4e0d20b091319544fef4558eec7a540eeeb8cbc4e09e5b6f19"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Universal CAD, CNC G-Code Toolpath, Vector & Document Inspection Studio."
     },
     "magiccarve": {
@@ -147,28 +147,28 @@
         "size": 116038079,
         "sha256": "aaf7a59bdd7d293f17e862a2dd31ff3778c2502408269bdbcee73067d5752f1e"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "WoodArt CAM Studio \u2014 Professional CAD/CAM Software for Woodworking, Laser Cutting & CNC Routers."
     },
     "magicstat": {
       "name": "Magic Stat",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "setup": {
         "url": "https://download.amsol.ca/magicstat-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicstat-setup-latest.zip",
         "filename": "magicstat-setup-latest.zip",
-        "size": 118973653,
-        "sha256": "a8ab98da8c0e013ea05399dcb5ad0421cfff3b5f0ec1f4ae034bd207f54570d5"
+        "size": 119506373,
+        "sha256": "a496f035705d4fb9519fe2a9585bb8241773893f7d73abb8d211337067535375"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicstat-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicstat-latest.zip",
         "filename": "magicstat-latest.zip",
-        "size": 118939596,
-        "sha256": "75504c4a13e3356512a23425ffdc2c2202153d816cec2d747360d47bdf7ff588"
+        "size": 119472300,
+        "sha256": "8aafa57d92aa1ea1120da47c67fb2f5b1fb5a692825896a1dc73292a97e61ca6"
       },
-      "published": "2026-11-28",
-      "description": "Desktop Statistical Analysis Studio, Biometrics, Survival Analysis & APA Research Lab."
+      "published": "2026-12-02",
+      "description": "Desktop Statistical Analysis Studio, Quality SPC/MSA Lab, DoE Optimizer & Research Suite."
     },
     "magicwatch": {
       "name": "Magic-Watch",
@@ -187,7 +187,7 @@
         "size": 47294425,
         "sha256": "6814f881f1502c2596d2d8b354d70e3956f3b0ab4036650f8cd6c1b6ba3e278b"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Pro-grade Desktop Gadget Watch with Luxury Visual Alerts & Theme Studio."
     },
     "magicmidi": {
@@ -207,14 +207,14 @@
         "size": 100906727,
         "sha256": "cb9b352493271ed917e3c685dbe92b5a2217b4d57f98bb3d84ad744c102a1967"
       },
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "description": "Desktop MIDI Studio, 16-Channel (25-Instrument) AI Audio-to-MIDI Splitter, Western Modes & Arabic Maqamat."
     },
     "magicpdf": {
       "name": "Magic PDF",
       "version": "1.5.0",
       "windows": "https://download.amsol.ca/magicpdf-latest.zip",
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "size": 40183020,
       "sha256": "60a4f5c22ee3a6509f6b92a2a07c3905cfc2c9ee5349e5d4a1329c314da17e0a",
       "description": "Split, merge and reorganise PDF documents."
@@ -223,7 +223,7 @@
       "name": "Magic Video",
       "version": "1.2.0",
       "windows": "https://github.com/alaahadyhostinger/magicvideo/releases/latest/download/magicvideo-portable.zip",
-      "published": "2026-11-28",
+      "published": "2026-12-02",
       "size": 158419766,
       "sha256": "3e6605b766ecad7f311c1d0bfa81024a1b02ea91bc0c8bc46fae859b85c13bcf",
       "description": "Convert, trim, join and edit video & AI PureVoice audio."
