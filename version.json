@@ -1,8 +1,28 @@
 {
   "portal": "download.amsol.ca",
   "publisher": "Advanced Management Solutions (https://amsol.ca)",
-  "updated": "2026-12-02",
+  "updated": "2026-12-11",
   "products": {
+    "magicip": {
+      "name": "Magic-IP",
+      "version": "1.0.0",
+      "setup": {
+        "url": "https://download.amsol.ca/magicip-setup-latest.zip",
+        "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicip-setup-latest.zip",
+        "filename": "magicip-setup-latest.zip",
+        "size": 118634289,
+        "sha256": "06c81826e3f61cce43cbe6ea67c300a7b27923fb2cd7a67ff574b8e0c4a70e50"
+      },
+      "portable": {
+        "url": "https://download.amsol.ca/magicip-latest.zip",
+        "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicip-latest.zip",
+        "filename": "magicip-latest.zip",
+        "size": 117393616,
+        "sha256": "3a831335889d55b9aa360422920710f92308af6feeab2b7d634cd9849289fc84"
+      },
+      "published": "2026-12-11",
+      "description": "Local Network Discovery, Native Windows Wi-Fi Analyzer, Website & TLS Uptime Monitor, DNS Lab & Website Security Intelligence."
+    },
     "magicmusic": {
       "name": "Magic-Music",
       "version": "1.0.0",

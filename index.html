@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Downloads — Advanced Management Solutions (AMSOL)</title>
-<meta name="description" content="Official downloads for Advanced Management Solutions desktop & mobile applications: Magic-Norton, Magic Live Camera, Magic Sudoku, Magic Viewer, Magic Carve, Magic Stat, Magic-Watch, MagicMidi, Magic PDF, and Magic Video.">
+<meta name="description" content="Official downloads for Advanced Management Solutions desktop & mobile applications: Magic-IP, Magic-Norton, Magic Live Camera, Magic Sudoku, Magic Viewer, Magic Carve, Magic Stat, Magic-Watch, MagicMidi, Magic PDF, and Magic Video.">
 <link rel="canonical" href="https://download.amsol.ca/">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="Downloads — Advanced Management Solutions">
-<meta property="og:description" content="Official downloads for Magic-Norton, Magic Live Camera, Magic Sudoku, Magic Viewer, Magic Carve, Magic Stat, Magic-Watch, MagicMidi, Magic PDF and Magic Video. Fast, secure, and zero telemetry.">
+<meta property="og:description" content="Official downloads for Magic-IP, Magic-Norton, Magic Live Camera, Magic Sudoku, Magic Viewer, Magic Carve, Magic Stat, Magic-Watch, MagicMidi, Magic PDF and Magic Video. Fast, secure, and zero telemetry.">
 <meta property="og:url" content="https://download.amsol.ca/">
 <meta property="og:image" content="https://download.amsol.ca/assets/img/magicwatch-icon.png">
 <meta name="twitter:card" content="summary">
@@ -88,6 +88,66 @@
     <p id="platform-note" class="platform-note" hidden></p>
 
     <div class="grid">
+
+      <!-- ================= Magic-IP ================= -->
+      <article class="card" data-repo="magicip">
+        <header class="card-head">
+          <img class="app-icon" src="assets/img/magicip-icon.png" alt="Magic-IP icon" width="256" height="256">
+          <div class="card-title">
+            <h2>Magic-IP</h2>
+            <p class="card-tagline">Local Network Discovery, Native Windows Wi-Fi Analyzer, Website &amp; TLS Monitor, DNS Lab &amp; Website Security Intelligence.</p>
+            <p class="version" data-role="version">
+              <span class="version-badge" data-role="version-badge">Version 1.0.0</span>
+            </p>
+          </div>
+        </header>
+
+        <ul class="btn-row">
+          <!-- Option 1: Setup Installer -->
+          <li>
+            <a class="btn is-primary"
+               href="https://download.amsol.ca/magicip-setup-latest.zip"
+               data-asset="magicip-setup-latest.zip"
+               data-flavor="setup"
+               data-recommended="true">
+              <svg class="os-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 4.6 10.4 3.6v7.6H3Zm0 14.8 7.4 1V12.8H3Zm9-15.9L21 2.2v9H12Zm0 17.4L21 21.8v-9H12Z"/></svg>
+              <span class="btn-text">
+                <span class="btn-label-row">
+                  <span class="btn-label"><span data-i18n="downloadSetup">Download Setup (Installer)</span> &mdash; Magic-IP</span>
+                  <span class="badge-tag" data-i18n="recommended">Recommended</span>
+                </span>
+                <span class="btn-meta" data-role="meta">Windows 10/11 &middot; 64-bit &middot; Setup Wizard ZIP (~113.1 MB)</span>
+              </span>
+            </a>
+          </li>
+
+          <!-- Option 2: Portable Version -->
+          <li>
+            <a class="btn is-secondary"
+               href="https://download.amsol.ca/magicip-latest.zip"
+               data-asset="magicip-latest.zip"
+               data-flavor="portable">
+              <svg class="os-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+              <span class="btn-text">
+                <span class="btn-label-row">
+                  <span class="btn-label"><span data-i18n="downloadPortable">Download Portable</span> &mdash; Magic-IP</span>
+                  <span class="badge-tag is-portable" data-i18n="portableZip">Portable ZIP</span>
+                </span>
+                <span class="btn-meta" data-role="meta">Windows 10/11 &middot; 64-bit &middot; Standalone ZIP (~112.0 MB) &middot; No install required</span>
+              </span>
+            </a>
+          </li>
+        </ul>
+
+        <details class="notes">
+          <summary data-i18n="notesAndFeatures">Installation notes &amp; Features</summary>
+          <div class="notes-body">
+            <p><strong>Option 1 &mdash; Windows Setup (Installer):</strong> Unzip <code>magicip-setup-latest.zip</code> and run <code>Magic-IP-Setup.exe</code>. Installs per user with Desktop &amp; Start Menu shortcuts and uninstaller.</p>
+            <p><strong>Option 2 &mdash; Windows Portable:</strong> Unzip <code>magicip-latest.zip</code> anywhere (including a USB flash drive) and run <code>Magic-IP.exe</code> directly with zero installation.</p>
+            <p><strong>Key Features:</strong> Safe local-subnet LAN device discovery (<code>iphlpapi.dll</code> SendARP + ARP table + TCP probes + offline IEEE OUI lookup + custom device names/trust); Native Windows Wi-Fi Analyzer (<code>wlanapi.dll</code> 2.4/5/6 GHz bands, live signal &amp; channel crowding charts); Website Uptime &amp; strict TLS Certificate Expiry Monitor with desktop alerts; Pure-Python RFC 1035 DNS Lookup &amp; Multi-Resolver Comparison (A, AAAA, CNAME, MX, NS, TXT, SOA, PTR, SRV, CAA); Built-in <strong>Website Security &amp; Reputation</strong> workspace (Local Blocklists/Allowlists with conflict protection, RDAP Newly Registered Domain age detection, optional BYOK Google Web Risk v1, VirusTotal v3, URLhaus &amp; Cloudflare Intel encrypted via Windows DPAPI, privacy-first Domain-Only &amp; Local-Only modes, Security Watchlist, and query-redacted CSV/PDF reports); Safe Ping/Traceroute/TCP diagnostics; 6 Color Themes &amp; 5 Languages (EN, FR, AR RTL, ES, DE).</p>
+          </div>
+        </details>
+      </article>
 
       <!-- ================= Magic-Music ================= -->
       <article class="card" data-repo="magicmusic">
@@ -806,6 +866,8 @@
             <tr><th scope="col">Package File</th><th scope="col">Flavor</th><th scope="col">Size</th><th scope="col">SHA-256 Checksum</th></tr>
           </thead>
           <tbody id="checksum-rows">
+            <tr><td><a href="https://download.amsol.ca/magicip-setup-latest.zip">magicip-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~113.1 MB</td><td class="digest">06c81826e3f61cce43cbe6ea67c300a7b27923fb2cd7a67ff574b8e0c4a70e50</td></tr>
+            <tr><td><a href="https://download.amsol.ca/magicip-latest.zip">magicip-latest.zip</a></td><td>Portable ZIP</td><td>~112.0 MB</td><td class="digest">3a831335889d55b9aa360422920710f92308af6feeab2b7d634cd9849289fc84</td></tr>
             <tr><td><a href="https://download.amsol.ca/magicmusic-setup-latest.zip">magicmusic-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~105 MB</td><td class="digest">b15daf0ce762326576e723f7f93fad5881bc015fd55eb010ca11f7234c82aae9</td></tr>
             <tr><td><a href="https://download.amsol.ca/magicmusic-latest.zip">magicmusic-latest.zip</a></td><td>Portable ZIP</td><td>~105 MB</td><td class="digest">cee6039cbd86af7bf2c117aefa0241630551ed64600aae2e8a4ef29b39345522</td></tr>
             <tr><td><a href="https://download.amsol.ca/magiccourier-setup-latest.zip">magiccourier-setup-latest.zip</a></td><td>Setup Installer ZIP</td><td>~75.7 MB</td><td class="digest">0b430e6e97ed9d33a462c39ae47e7163bf99501ae7704c2164f666a68ac67964</td></tr>
