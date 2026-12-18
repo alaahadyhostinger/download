@@ -1,7 +1,7 @@
 {
   "portal": "download.amsol.ca",
   "publisher": "Advanced Management Solutions (https://amsol.ca)",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "products": {
     "magicip": {
       "name": "Magic-IP",
@@ -212,23 +212,23 @@
     },
     "magicmidi": {
       "name": "MagicMidi",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "setup": {
         "url": "https://download.amsol.ca/magicmidi-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmidi-setup-latest.zip",
         "filename": "magicmidi-setup-latest.zip",
-        "size": 100914831,
-        "sha256": "80ab8273cc924884af691f2a15075c9aee4ba160073e33b4908094183e95474e"
+        "size": 102902771,
+        "sha256": "5b3f1afcab9a4c947e57e52f12c2ae63d75628fac03ae139e0b26b1249b0f580"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicmidi-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmidi-latest.zip",
         "filename": "magicmidi-latest.zip",
-        "size": 100906727,
-        "sha256": "cb9b352493271ed917e3c685dbe92b5a2217b4d57f98bb3d84ad744c102a1967"
+        "size": 101261944,
+        "sha256": "a8bcc79e6e63dcb5c92719c7f889efc6b79a16a26b1ae2279012fa4d1e7ac077"
       },
-      "published": "2026-12-02",
-      "description": "Desktop MIDI Studio, 16-Channel (25-Instrument) AI Audio-to-MIDI Splitter, Western Modes & Arabic Maqamat."
+      "published": "2026-12-18",
+      "description": "Desktop MIDI Studio, JasChord Live Chord Reader/Finder, 4-Stem Splitter, Lead Sheet Writer, MusicXML Reader, Practice Studio, Western Modes & Arabic Maqamat."
     },
     "magicpdf": {
       "name": "Magic PDF",
