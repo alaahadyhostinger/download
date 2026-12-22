@@ -1,160 +1,238 @@
 /* ==========================================================================
-   download.amsol.ca — 6 Color Themes, 5 Languages (EN/FR/AR/ES/DE) & Platform Helper
+   download.amsol.ca — AMS 6 Round-Swatch Themes, 6 Languages & Shared Prefs
    © 2026 Advanced Management Solutions — https://amsol.ca
    ========================================================================== */
 (function () {
   'use strict';
 
   var root = document.documentElement;
-  var themeSelect = document.getElementById('theme-select');
-  var langSelect = document.getElementById('lang-select');
-  var themeDots = document.querySelectorAll('[data-set-theme]');
-
-  var VALID_THEMES = ['dark', 'light', 'classic_commander', 'emerald_matrix', 'sunset_amber', 'royal_amethyst'];
+  var THEMES = ['ocean', 'midnight', 'sunset', 'graphite', 'evergreen', 'orchid'];
+  var LANGS = ['en', 'fr', 'es', 'de', 'it', 'ar'];
+  var AMS_SITES = ['amsol.ca', 'www.amsol.ca', 'download.amsol.ca', 'kpi.amsol.ca', 'teamsynco.alaahady.com', 'magic-sudoku.alaahady.com'];
+  var SHARED_COOKIE = 'ams-prefs';
+  var LOCAL_KEY = 'ams-prefs-local';
+  var YEAR_SEC = 60 * 60 * 24 * 365;
 
   var I18N = {
     en: {
-      dir: 'ltr',
-      navDownloads: 'Downloads',
-      navPrivacy: 'Privacy Policy',
+      dir: 'ltr', themeLabel: 'THEME', navDownloads: 'Downloads', navPrivacy: 'Privacy',
+      navTerms: 'Terms', navCookies: 'Cookies', navAccessibility: 'Accessibility', navDisclaimer: 'Disclaimer',
       heroTitle: 'Official Software Downloads',
       heroSub: 'Professional Windows & Mobile software suites engineered by Advanced Management Solutions (AMSOL) — 100% local execution, fast, and zero telemetry.',
-      signpathText: 'This project uses',
-      signpathSuffix: 'for secure code signing.',
-      downloadSetup: 'Download Setup (Installer)',
-      downloadPortable: 'Download Portable',
-      recommended: 'Recommended',
-      portableZip: 'Portable ZIP',
-      notesAndFeatures: 'Installation notes & Features',
+      signpathText: 'This project uses', signpathSuffix: 'for secure code signing.',
+      downloadSetup: 'Download Setup (Installer)', downloadPortable: 'Download Portable',
+      recommended: 'Recommended', portableZip: 'Portable ZIP', notesAndFeatures: 'Installation notes & Features',
       securityTitle: 'Security & Cryptographic SHA-256 Verification',
       smartscreenNote: 'While our signing pipeline is being finalized with the Certificate Authority, Windows SmartScreen may show an "unrecognised publisher" notification — choose More info → Run anyway.',
       verifyIntro: 'You can independently verify that any downloaded package matches our official build by checking its SHA-256 cryptographic fingerprint:'
     },
     fr: {
-      dir: 'ltr',
-      navDownloads: 'Téléchargements',
-      navPrivacy: 'Confidentialité',
+      dir: 'ltr', themeLabel: 'THÈME', navDownloads: 'Téléchargements', navPrivacy: 'Confidentialité',
+      navTerms: 'Conditions', navCookies: 'Témoins', navAccessibility: 'Accessibilité', navDisclaimer: 'Avis juridique',
       heroTitle: 'Téléchargements Officiels de Logiciels',
       heroSub: 'Suites logicielles professionnelles Windows et mobiles conçues par Advanced Management Solutions (AMSOL) — exécution 100 % locale, rapide et sans télémétrie.',
-      signpathText: 'Ce projet utilise',
-      signpathSuffix: 'pour la signature sécurisée du code.',
-      downloadSetup: 'Télécharger l’Installateur (Setup)',
-      downloadPortable: 'Télécharger la Version Portable',
-      recommended: 'Recommandé',
-      portableZip: 'ZIP Portable',
-      notesAndFeatures: 'Notes d’installation et fonctionnalités',
+      signpathText: 'Ce projet utilise', signpathSuffix: 'pour la signature sécurisée du code.',
+      downloadSetup: 'Télécharger l’Installateur (Setup)', downloadPortable: 'Télécharger la Version Portable',
+      recommended: 'Recommandé', portableZip: 'ZIP Portable', notesAndFeatures: 'Notes d’installation et fonctionnalités',
       securityTitle: 'Sécurité et Vérification Cryptographique SHA-256',
       smartscreenNote: 'Si Windows SmartScreen affiche un avertissement d’éditeur inconnu, cliquez sur Informations complémentaires → Exécuter quand même.',
       verifyIntro: 'Vous pouvez vérifier l’intégrité de chaque archive téléchargée à l’aide de son empreinte SHA-256 officielle :'
     },
-    ar: {
-      dir: 'rtl',
-      navDownloads: 'التحميلات',
-      navPrivacy: 'سياسة الخصوصية',
-      heroTitle: 'بوابة التحميل الرسمية للبرامج',
-      heroSub: 'حزم برمجيات احترافية لأنظمة ويندوز والهواتف الذكية من شركة الحلول الإدارية المتقدمة (AMSOL) — تشغيل محلي 100%، سرعة فائقة، وخصوصية تامة بدون تتبع.',
-      signpathText: 'يستخدم هذا المشروع',
-      signpathSuffix: 'للتوقيع الرقمي الآمن للبرمجيات.',
-      downloadSetup: 'تحميل برنامج التثبيت (Setup)',
-      downloadPortable: 'تحميل النسخة المحمولة (Portable)',
-      recommended: 'موصى به',
-      portableZip: 'نسخة محمولة ZIP',
-      notesAndFeatures: 'ملاحظات التثبيت والمميزات',
-      securityTitle: 'الأمان والتحقق الرقمي عبر بصمة SHA-256',
-      smartscreenNote: 'في حال ظهور تنبيه Windows SmartScreen، اختر مزيد من المعلومات (More info) ثم التشغيل على أي حال (Run anyway).',
-      verifyIntro: 'يمكنك التحقق من سلامة وموثوقية أي حزمة تم تنزيلها عبر مطابقة بصمة التشفير SHA-256 الرسمية:'
-    },
     es: {
-      dir: 'ltr',
-      navDownloads: 'Descargas',
-      navPrivacy: 'Política de Privacidad',
+      dir: 'ltr', themeLabel: 'TEMA', navDownloads: 'Descargas', navPrivacy: 'Privacidad',
+      navTerms: 'Términos', navCookies: 'Cookies', navAccessibility: 'Accesibilidad', navDisclaimer: 'Descargo',
       heroTitle: 'Descargas Oficiales de Software',
       heroSub: 'Suites de software profesionales para Windows y dispositivos móviles desarrolladas por Advanced Management Solutions (AMSOL) — ejecución 100 % local y cero telemetría.',
-      signpathText: 'Este proyecto utiliza',
-      signpathSuffix: 'para la firma segura de código.',
-      downloadSetup: 'Descargar Instalador (Setup)',
-      downloadPortable: 'Descargar Versión Portátil',
-      recommended: 'Recomendado',
-      portableZip: 'ZIP Portátil',
-      notesAndFeatures: 'Notas de instalación y características',
+      signpathText: 'Este proyecto utiliza', signpathSuffix: 'para la firma segura de código.',
+      downloadSetup: 'Descargar Instalador (Setup)', downloadPortable: 'Descargar Versión Portátil',
+      recommended: 'Recomendado', portableZip: 'ZIP Portátil', notesAndFeatures: 'Notas de instalación y características',
       securityTitle: 'Seguridad y Verificación Criptográfica SHA-256',
       smartscreenNote: 'Si Windows SmartScreen muestra una notificación, seleccione Más información → Ejecutar de todas formas.',
       verifyIntro: 'Puede verificar de forma independiente que cualquier paquete descargado coincide con nuestra compilación oficial mediante su huella SHA-256:'
     },
     de: {
-      dir: 'ltr',
-      navDownloads: 'Downloads',
-      navPrivacy: 'Datenschutz',
+      dir: 'ltr', themeLabel: 'DESIGN', navDownloads: 'Downloads', navPrivacy: 'Datenschutz',
+      navTerms: 'Bedingungen', navCookies: 'Cookies', navAccessibility: 'Barrierefreiheit', navDisclaimer: 'Haftungsausschluss',
       heroTitle: 'Offizielle Software-Downloads',
       heroSub: 'Professionelle Windows- und Mobile-Softwarepakete von Advanced Management Solutions (AMSOL) — 100 % lokale Ausführung, schnell und ohne Telemetrie.',
-      signpathText: 'Dieses Projekt nutzt',
-      signpathSuffix: 'für sichere Code-Signierung.',
-      downloadSetup: 'Setup-Installer herunterladen',
-      downloadPortable: 'Portable Version herunterladen',
-      recommended: 'Empfohlen',
-      portableZip: 'Portables ZIP',
-      notesAndFeatures: 'Installationshinweise & Funktionen',
+      signpathText: 'Dieses Projekt nutzt', signpathSuffix: 'für sichere Code-Signierung.',
+      downloadSetup: 'Setup-Installer herunterladen', downloadPortable: 'Portable Version herunterladen',
+      recommended: 'Empfohlen', portableZip: 'Portables ZIP', notesAndFeatures: 'Installationshinweise & Funktionen',
       securityTitle: 'Sicherheit & Kryptografische SHA-256-Prüfung',
       smartscreenNote: 'Falls Windows SmartScreen einen Hinweis anzeigt, wählen Sie Weitere Informationen → Trotzdem ausführen.',
       verifyIntro: 'Sie können jedes heruntergeladene Paket anhand seines offiziellen SHA-256-Fingerabdrucks überprüfen:'
+    },
+    it: {
+      dir: 'ltr', themeLabel: 'TEMA', navDownloads: 'Download', navPrivacy: 'Privacy',
+      navTerms: 'Termini', navCookies: 'Cookie', navAccessibility: 'Accessibilità', navDisclaimer: 'Disclaimer',
+      heroTitle: 'Download Ufficiali del Software',
+      heroSub: 'Suite software professionali per Windows e dispositivi mobili sviluppate da Advanced Management Solutions (AMSOL) — esecuzione 100% locale e zero telemetria.',
+      signpathText: 'Questo progetto utilizza', signpathSuffix: 'per la firma sicura del codice.',
+      downloadSetup: 'Scarica Installatore (Setup)', downloadPortable: 'Scarica Versione Portatile',
+      recommended: 'Consigliato', portableZip: 'ZIP Portatile', notesAndFeatures: 'Note di installazione e funzionalità',
+      securityTitle: 'Sicurezza e Verifica Crittografica SHA-256',
+      smartscreenNote: 'Se Windows SmartScreen mostra un avviso, scegli Ulteriori informazioni → Esegui comunque.',
+      verifyIntro: 'Puoi verificare in modo indipendente che ogni pacchetto scaricato corrisponda alla nostra build ufficiale tramite la sua impronta SHA-256:'
+    },
+    ar: {
+      dir: 'rtl', themeLabel: 'المظهر', navDownloads: 'التحميلات', navPrivacy: 'الخصوصية',
+      navTerms: 'الشروط', navCookies: 'ملفات الارتباط', navAccessibility: 'إمكانية الوصول', navDisclaimer: 'إخلاء المسؤولية',
+      heroTitle: 'بوابة التحميل الرسمية للبرامج',
+      heroSub: 'حزم برمجيات احترافية لأنظمة ويندوز والهواتف الذكية من شركة الحلول الإدارية المتقدمة (AMSOL) — تشغيل محلي 100%، سرعة فائقة، وخصوصية تامة بدون تتبع.',
+      signpathText: 'يستخدم هذا المشروع', signpathSuffix: 'للتوقيع الرقمي الآمن للبرمجيات.',
+      downloadSetup: 'تحميل برنامج التثبيت (Setup)', downloadPortable: 'تحميل النسخة المحمولة (Portable)',
+      recommended: 'موصى به', portableZip: 'نسخة محمولة ZIP', notesAndFeatures: 'ملاحظات التثبيت والمميزات',
+      securityTitle: 'الأمان والتحقق الرقمي عبر بصمة SHA-256',
+      smartscreenNote: 'في حال ظهور تنبيه Windows SmartScreen، اختر مزيد من المعلومات (More info) ثم التشغيل على أي حال (Run anyway).',
+      verifyIntro: 'يمكنك التحقق من سلامة وموثوقية أي حزمة تم تنزيلها عبر مطابقة بصمة التشفير SHA-256 الرسمية:'
     }
   };
 
-  function applyTheme(theme) {
-    if (VALID_THEMES.indexOf(theme) === -1) theme = 'dark';
-    root.setAttribute('data-theme', theme);
-    if (themeSelect && themeSelect.value !== theme) {
-      themeSelect.value = theme;
+  function isTheme(v) { return THEMES.indexOf(String(v)) > -1; }
+  function isLang(v) { return LANGS.indexOf(String(v)) > -1; }
+  function parentDomain() {
+    var h = location.hostname.toLowerCase();
+    return (h === 'amsol.ca' || h.slice(-9) === '.amsol.ca') ? '.amsol.ca' : '';
+  }
+  function parseCookie(raw) {
+    if (!raw) return null;
+    var parts = raw.split('.');
+    var at = Number(parts[2]);
+    if (!isFinite(at) || at <= 0) return null;
+    return { theme: isTheme(parts[0]) ? parts[0] : undefined, lang: isLang(parts[1]) ? parts[1] : undefined, at: at };
+  }
+  function readSharedCookie() {
+    var m = document.cookie.match(/(?:^|; )ams-prefs=([^;]*)/);
+    return m ? parseCookie(decodeURIComponent(m[1])) : null;
+  }
+  function writeSharedCookie(p) {
+    var d = parentDomain();
+    var sec = location.protocol === 'https:' ? '; secure' : '';
+    var val = (p.theme || '') + '.' + (p.lang || '') + '.' + p.at;
+    document.cookie = SHARED_COOKIE + '=' + encodeURIComponent(val) + '; path=/; max-age=' + YEAR_SEC + '; samesite=lax' + (d ? '; domain=' + d : '') + sec;
+  }
+  function readLocal() {
+    try {
+      var p = JSON.parse(localStorage.getItem(LOCAL_KEY) || 'null');
+      return p && isFinite(p.at) ? { theme: isTheme(p.theme) ? p.theme : undefined, lang: isLang(p.lang) ? p.lang : undefined, at: p.at } : null;
+    } catch (e) { return null; }
+  }
+  function takeHandoff() {
+    try {
+      var url = new URL(location.href);
+      if (!url.searchParams.has('ams_at')) return null;
+      var at = Number(url.searchParams.get('ams_at'));
+      var p = {
+        theme: isTheme(url.searchParams.get('ams_t')) ? url.searchParams.get('ams_t') : undefined,
+        lang: isLang(url.searchParams.get('ams_l')) ? url.searchParams.get('ams_l') : undefined,
+        at: Math.min(at, Date.now())
+      };
+      url.searchParams.delete('ams_t');
+      url.searchParams.delete('ams_l');
+      url.searchParams.delete('ams_at');
+      history.replaceState(history.state, '', url.pathname + url.search + url.hash);
+      return isFinite(at) && at > 0 ? p : null;
+    } catch (e) { return null; }
+  }
+  function newest() {
+    var list = [];
+    for (var i = 0; i < arguments.length; i++) if (arguments[i]) list.push(arguments[i]);
+    list.sort(function (a, b) { return b.at - a.at; });
+    if (!list.length) return null;
+    var theme, lang;
+    for (var j = 0; j < list.length; j++) {
+      if (!theme && list[j].theme) theme = list[j].theme;
+      if (!lang && list[j].lang) lang = list[j].lang;
     }
-    Array.prototype.forEach.call(themeDots, function (btn) {
-      btn.classList.toggle('is-active', btn.getAttribute('data-set-theme') === theme);
-    });
-    try { localStorage.setItem('amsol-theme', theme); } catch (e) {}
+    return { theme: theme, lang: lang, at: list[0].at };
+  }
+  function savePrefs(change) {
+    var cur = newest(readLocal(), readSharedCookie());
+    var next = { theme: change.theme || (cur && cur.theme) || 'ocean', lang: change.lang || (cur && cur.lang) || 'en', at: Date.now() };
+    try { localStorage.setItem(LOCAL_KEY, JSON.stringify(next)); } catch (e) {}
+    writeSharedCookie(next);
+    return next;
   }
 
-  function applyLanguage(lang) {
+  var swatches = document.querySelectorAll('[data-set-theme]');
+  var langSelects = document.querySelectorAll('.ams-lang-select');
+
+  function applyTheme(theme, persist) {
+    if (!isTheme(theme)) theme = 'ocean';
+    root.setAttribute('data-theme', theme);
+    Array.prototype.forEach.call(swatches, function (btn) {
+      var active = btn.getAttribute('data-set-theme') === theme;
+      btn.classList.toggle('active', active);
+      btn.setAttribute('aria-checked', active ? 'true' : 'false');
+      btn.setAttribute('tabindex', active ? '0' : '-1');
+    });
+    if (persist) savePrefs({ theme: theme });
+  }
+
+  function applyLanguage(lang, persist) {
+    if (!isLang(lang)) lang = 'en';
     var dict = I18N[lang] || I18N.en;
     root.setAttribute('lang', lang);
     root.setAttribute('dir', dict.dir);
-    if (langSelect && langSelect.value !== lang) {
-      langSelect.value = lang;
-    }
+    Array.prototype.forEach.call(langSelects, function (sel) {
+      if (sel.value !== lang) sel.value = lang;
+    });
     Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
       var key = el.getAttribute('data-i18n');
       if (dict[key]) el.textContent = dict[key];
     });
-    try { localStorage.setItem('amsol-lang', lang); } catch (e) {}
+    if (persist) savePrefs({ lang: lang });
   }
 
-  // Initialize saved theme & language
-  try {
-    var savedTheme = localStorage.getItem('amsol-theme') || 'dark';
-    applyTheme(savedTheme);
-    var savedLang = localStorage.getItem('amsol-lang') || 'en';
-    applyLanguage(savedLang);
-  } catch (e) {
-    applyTheme('dark');
-    applyLanguage('en');
+  // Sync on load: handoff > shared cookie > local
+  var best = newest(takeHandoff(), readSharedCookie(), readLocal());
+  if (best) {
+    try { localStorage.setItem(LOCAL_KEY, JSON.stringify(best)); } catch (e) {}
+    writeSharedCookie(best);
   }
+  applyTheme((best && best.theme) || 'ocean', false);
+  applyLanguage((best && best.lang) || 'en', false);
 
-  if (themeSelect) {
-    themeSelect.addEventListener('change', function (e) {
-      applyTheme(e.target.value);
-    });
-  }
-
-  Array.prototype.forEach.call(themeDots, function (btn) {
-    btn.addEventListener('click', function () {
-      applyTheme(btn.getAttribute('data-set-theme'));
+  // Wire swatches + keyboard arrows (RTL-aware)
+  Array.prototype.forEach.call(document.querySelectorAll('.theme-swatches-row'), function (group) {
+    var btns = Array.prototype.slice.call(group.querySelectorAll('[data-set-theme]'));
+    btns.forEach(function (btn, idx) {
+      btn.addEventListener('click', function () {
+        applyTheme(btn.getAttribute('data-set-theme'), true);
+      });
+      btn.addEventListener('keydown', function (e) {
+        var rtl = root.dir === 'rtl';
+        var step = e.key === 'ArrowRight' ? (rtl ? -1 : 1) : (e.key === 'ArrowLeft' ? (rtl ? 1 : -1) : 0);
+        if (!step) return;
+        e.preventDefault();
+        var nextIdx = (idx + step + btns.length) % btns.length;
+        applyTheme(btns[nextIdx].getAttribute('data-set-theme'), true);
+        btns[nextIdx].focus();
+      });
     });
   });
 
-  if (langSelect) {
-    langSelect.addEventListener('change', function (e) {
-      applyLanguage(e.target.value);
+  Array.prototype.forEach.call(langSelects, function (sel) {
+    sel.addEventListener('change', function (e) {
+      applyLanguage(e.target.value, true);
     });
-  }
+  });
 
-  var yearEl = document.getElementById('year');
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  // Hand-off decoration on links to other AMS sites
+  function decorateLink(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (!a) return;
+    try {
+      var url = new URL(a.href, location.href);
+      if (url.host === location.host || AMS_SITES.indexOf(url.host.toLowerCase()) === -1) return;
+      var p = newest(readLocal(), readSharedCookie());
+      if (!p) return;
+      if (p.theme) url.searchParams.set('ams_t', p.theme);
+      if (p.lang) url.searchParams.set('ams_l', p.lang);
+      url.searchParams.set('ams_at', String(p.at));
+      a.href = url.toString();
+    } catch (err) {}
+  }
+  document.addEventListener('click', decorateLink, true);
+  document.addEventListener('auxclick', decorateLink, true);
 })();

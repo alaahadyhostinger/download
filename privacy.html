@@ -1,28 +1,18 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="auto">
+<html lang="en" data-theme="ocean">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Advanced Management Solutions (AMSOL)</title>
-<meta name="description" content="Privacy Policy for Advanced Management Solutions desktop applications (Magic-Watch, MagicMidi, Magic PDF, Magic Video) and download.amsol.ca. Zero telemetry, 100% local processing.">
+<meta name="description" content="Privacy Policy for Advanced Management Solutions (AMSOL) desktop/mobile applications and download.amsol.ca.">
 <link rel="canonical" href="https://download.amsol.ca/privacy.html">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Privacy Policy — Advanced Management Solutions">
-<meta property="og:description" content="Privacy Policy for Advanced Management Solutions desktop applications and download portal. Zero telemetry, 100% local processing.">
-<meta property="og:url" content="https://download.amsol.ca/privacy.html">
-<meta property="og:image" content="https://download.amsol.ca/assets/img/magicwatch-icon.png">
-<meta name="twitter:card" content="summary">
-
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="icon" href="assets/img/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/img/magicpdf-icon.png">
+<script>try{var T=['ocean','midnight','sunset','graphite','evergreen','orchid'],q=new URLSearchParams(location.search),c=(document.cookie.match(/(?:^|; )ams-prefs=([^;]*)/)||[])[1],s=c?decodeURIComponent(c).split('.'):[],l=JSON.parse(localStorage.getItem('ams-prefs-local')||'null'),b=null;function k(t,a){a=+a;if(T.indexOf(t)>-1&&a>0&&(!b||a>b.a))b={t:t,a:a}}k(q.get('ams_t'),Math.min(+q.get('ams_at'),Date.now()));k(s[0],s[2]);if(l)k(l.theme,l.at);document.documentElement.dataset.theme=b?b.t:'ocean';}catch(e){document.documentElement.dataset.theme='ocean';}</script>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-
 <a class="skip-link" href="#main">Skip to content</a>
-
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="https://amsol.ca" aria-label="Advanced Management Solutions home">
@@ -33,131 +23,116 @@
     </a>
 
     <nav class="header-links" aria-label="Primary navigation">
-      <a href="https://download.amsol.ca/" class="header-link">Downloads</a>
-      <a href="privacy.html" class="header-link active">Privacy Policy</a>
-      <a href="https://amsol.ca" class="header-link">AMSOL.ca</a>
+      <a href="https://download.amsol.ca/" class="header-link" data-i18n="navDownloads">Downloads</a>
+      <a href="privacy.html" class="header-link active" data-i18n="navPrivacy">Privacy</a>
+      <a href="terms.html" class="header-link" data-i18n="navTerms">Terms</a>
+      <a href="https://amsol.ca" class="header-link" target="_blank" rel="noopener">AMSOL.ca</a>
     </nav>
 
-    <button id="theme-toggle" class="theme-toggle" type="button"
-            aria-label="Switch between light and dark theme">
-      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <circle cx="12" cy="12" r="4.2"/>
-        <g stroke-linecap="round">
-          <path d="M12 2.6v2.4M12 19v2.4M2.6 12h2.4M19 12h2.4M5.4 5.4l1.7 1.7M16.9 16.9l1.7 1.7M18.6 5.4l-1.7 1.7M7.1 16.9l-1.7 1.7"/>
-        </g>
-      </svg>
-      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path d="M20 14.2A8.2 8.2 0 1 1 9.8 4a6.6 6.6 0 0 0 10.2 10.2Z"/>
-      </svg>
-    </button>
+    <div class="portal-controls" role="group" aria-label="Theme and Language Preferences">
+      <div class="theme-swatches"><div class="theme-swatches-row" role="radiogroup" aria-label="Theme"><button type="button" role="radio" aria-checked="false" aria-label="Ocean" title="Ocean" class="theme-swatch" data-set-theme="ocean" style="--sw-from:#a9c8ff;--sw-to:#2563eb;"></button><button type="button" role="radio" aria-checked="false" aria-label="Midnight" title="Midnight" class="theme-swatch" data-set-theme="midnight" style="--sw-from:#5b5fc7;--sw-to:#1e1b4b;"></button><button type="button" role="radio" aria-checked="false" aria-label="Sunset" title="Sunset" class="theme-swatch" data-set-theme="sunset" style="--sw-from:#ffc49b;--sw-to:#ea580c;"></button><button type="button" role="radio" aria-checked="false" aria-label="Graphite" title="Graphite" class="theme-swatch" data-set-theme="graphite" style="--sw-from:#6b7280;--sw-to:#1f2937;"></button><button type="button" role="radio" aria-checked="false" aria-label="Evergreen" title="Evergreen" class="theme-swatch" data-set-theme="evergreen" style="--sw-from:#a7e3b9;--sw-to:#15803d;"></button><button type="button" role="radio" aria-checked="false" aria-label="Orchid" title="Orchid" class="theme-swatch" data-set-theme="orchid" style="--sw-from:#f0abfc;--sw-to:#9333ea;"></button></div></div>
+      <select id="lang-select-header" class="portal-select ams-lang-select" aria-label="Select Language">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="ar">العربية</option>
+      </select>
+    </div>
   </div>
 </header>
-
 <main id="main">
   <div class="wrap policy-wrap">
-
     <div class="policy-header">
-      <span class="policy-badge">🔒 Privacy Policy &middot; Zero Telemetry</span>
+      <span class="policy-badge">Privacy Policy &middot; Zero Telemetry</span>
       <h1>Privacy Policy</h1>
-      <p class="hero-sub">
-        Advanced Management Solutions (AMSOL) Software Privacy Statement.
+      <p class="hero-sub">How Advanced Management Solutions (AMSOL) handles personal information across download.amsol.ca and our desktop software.</p>
+      <p class="muted small">Last updated: 2026-12-21</p>
+    </div>
+
+    <div class="policy-review-note">
+      <strong>Template Notice:</strong> This policy page is a plain-language starting template prepared for Advanced Management Solutions (AMSOL) and does not constitute legal advice. It should be reviewed by qualified legal counsel. Where translations differ, the English version governs.
+    </div>
+
+    <nav class="policy-nav-pills" aria-label="Policy pages"><a class="policy-pill active" href="privacy.html">Privacy Policy</a><a class="policy-pill" href="cookies.html">Cookie Policy</a><a class="policy-pill" href="terms.html">Terms of Use</a><a class="policy-pill" href="accessibility.html">Accessibility</a><a class="policy-pill" href="disclaimer.html">Disclaimer</a></nav>
+
+    <article class="policy-card">
+      
+      <div class="policy-callout">
+        <p><strong>Our Core Privacy Promise:</strong> Advanced Management Solutions builds privacy-first desktop software. Our desktop applications execute locally on your computer with <strong>zero telemetry, zero advertising SDKs, and zero background tracking</strong>.</p>
+      </div>
+      <h2>1. Who We Are &amp; Person Responsible for Privacy</h2>
+      <p>This Privacy Policy applies to the public downloads portal at <a href="https://download.amsol.ca">https://download.amsol.ca</a> and the desktop and mobile applications distributed by <strong>Advanced Management Solutions (AMSOL)</strong>, Ontario, Canada: <strong>Magic-IP</strong>, <strong>Magic-Music</strong>, <strong>Magic Courier</strong>, <strong>Magic-Norton</strong>, <strong>Magic Live Camera</strong>, <strong>Magic Sudoku</strong>, <strong>Magic Viewer</strong>, <strong>Magic Carve</strong>, <strong>Magic Stat</strong>, <strong>Magic-Watch</strong>, <strong>MagicMidi</strong>, <strong>Magic PDF</strong>, and <strong>Magic Video</strong>.</p>
+      <p><strong>Person responsible for personal information (PIPEDA &amp; Quebec Law 25):</strong> Privacy Officer, Advanced Management Solutions — <a href="mailto:privacy@amsol.ca">privacy@amsol.ca</a>.</p>
+
+      <h2>2. What We Collect &amp; What Stays Local</h2>
+      <ul>
+        <li><strong>Desktop Applications (Local Execution):</strong> Your files, invoices, spreadsheets, audio/MIDI projects, CAD/CNC drawings, and settings stay on your own device. Where an app offers optional user-initiated network tools (such as Magic-IP local network/DNS/BYOK security lookups, Magic Courier connecting to your own Gmail IMAP account, or Magic Live Camera loading public Ontario traffic camera feeds), connections go directly from your machine to the service you select; AMSOL does not receive or log your files or credentials.</li>
+        <li><strong>Shared Theme &amp; Language Preference:</strong> Your chosen theme and language on <code>download.amsol.ca</code> are stored in a functional cookie (<code>ams-prefs</code> on <code>.amsol.ca</code>) and browser <code>localStorage</code> so your display preferences carry across AMS websites. These are functional settings, not tracking. See our <a href="cookies.html">Cookie Policy</a>.</li>
+        <li><strong>Web Server Access Logs:</strong> Our web host (AMS VPS / Nginx) records standard connection metadata (IP address, requested URL, user agent, timestamp) strictly for reliability and DDoS/abuse protection, purged within 90 days.</li>
+        <li><strong>Download Assets:</strong> Release ZIP/APK packages are served via GitHub Releases (Microsoft/GitHub), which applies its own server logging and privacy practices when downloading binaries.</li>
+      </ul>
+
+      <h2>3. Why We Use Information &amp; No Sale of Data</h2>
+      <p>We use server logs and functional preferences solely to deliver software downloads, remember your chosen theme/language, maintain security, and meet legal obligations. We <strong>never sell</strong> personal information and never install marketing pixels or behavioral analytics on <code>download.amsol.ca</code>.</p>
+
+      <h2>4. Where Data Is Stored &amp; Security</h2>
+      <p>The portal runs on AMS VPS infrastructure behind HTTPS/TLS encryption, and release packages are distributed via GitHub Releases (which may process requests in the United States and other countries subject to local laws). All packages publish SHA-256 checksums for independent verification, and binaries use <a href="https://signpath.org/" target="_blank" rel="noopener">SignPath Foundation</a> code signing. Any privacy breach creating a real risk of significant harm will be reported as required by Canadian law.</p>
+
+      <h2>5. Your Rights, Children &amp; International Visitors</h2>
+      <p>Under Canadian privacy law (PIPEDA and Quebec Law 25), as well as GDPR/UK GDPR and California privacy rights where applicable, you may request access, correction, portability, or deletion of personal information held by AMSOL by emailing <a href="mailto:privacy@amsol.ca">privacy@amsol.ca</a>. After verifying your identity, we respond within <strong>30 days</strong>. You may also contact the Office of the Privacy Commissioner of Canada or the Commission d’accès à l’information du Québec.</p>
+      <p>This website is not directed at children under 13 and we do not knowingly collect personal information from children under 13.</p>
+    
+      <div class="policy-callout" style="margin-top: 24px;">
+        <p><strong>Advanced Management Solutions (AMSOL)</strong><br>
+        <strong>Location:</strong> Ontario, Canada<br>
+        <strong>Privacy Officer:</strong> <a href="mailto:privacy@amsol.ca">privacy@amsol.ca</a><br>
+        <strong>Support:</strong> <a href="mailto:support@amsol.ca">support@amsol.ca</a><br>
+        <strong>Website:</strong> <a href="https://amsol.ca" target="_blank" rel="noopener">https://amsol.ca</a> &middot; <a href="https://download.amsol.ca/">https://download.amsol.ca</a></p>
+      </div>
+      <p style="margin-top: 24px;">
+        <a href="https://download.amsol.ca/" class="btn is-primary" style="display:inline-flex;align-items:center;gap:8px;">&larr; Return to Downloads</a>
+      </p>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand-col">
+      <a class="brand" href="https://amsol.ca" target="_blank" rel="noopener" aria-label="Advanced Management Solutions">
+        <img class="brand-logo brand-logo-light" src="assets/img/ams-logo-blue.png" alt="Advanced Management Solutions" width="677" height="254">
+        <img class="brand-logo brand-logo-dark" src="assets/img/ams-logo-white.png" alt="Advanced Management Solutions" width="992" height="372">
+      </a>
+      <p class="copyright">
+        <a href="https://amsol.ca" target="_blank" rel="noopener">&copy; 2026 Advanced Management Solutions. All rights reserved.</a>
       </p>
     </div>
 
-    <article class="policy-card">
-      <div class="policy-callout">
-        <p><strong>Our Core Privacy Promise:</strong> Advanced Management Solutions builds privacy-first desktop software. Our applications execute 100% locally on your machine and collect <strong>zero personal data, zero analytics, and zero background telemetry</strong>.</p>
-      </div>
-
-      <p><em>Effective Date: August 30, 2026 &middot; Last Updated: September 1, 2026</em></p>
-
-      <h2>1. Introduction &amp; Publisher Identity</h2>
-      <p>This Privacy Policy applies to the software applications and web download services provided by <strong>Advanced Management Solutions</strong> ("AMSOL", "AMS", "we", "us", or "our"), including but not limited to:</p>
-      <ul>
-        <li><strong>Magic-Watch</strong> (Desktop Gadget Chronometer &amp; Visual Alert Complication)</li>
-        <li><strong>MagicMidi</strong> (Desktop MIDI Studio, AI Audio-to-MIDI &amp; Falling-Notes Visualizer)</li>
-        <li><strong>Magic PDF</strong> (Desktop PDF document manager, splitter and merger)</li>
-        <li><strong>Magic Video</strong> (Desktop video transcoder, trimmer and audio utility)</li>
-        <li><strong>Downloads Portal</strong> hosted at <a href="https://download.amsol.ca">https://download.amsol.ca</a></li>
-      </ul>
-      <p>We are dedicated to safeguarding the privacy and security of our users. We believe desktop utility tools should perform their functions efficiently and transparently without monitoring your activity or monetizing your personal information.</p>
-
-      <h2>2. Desktop Applications Privacy (Zero Telemetry Guarantee)</h2>
-      <p>All desktop software published by Advanced Management Solutions operates under a strict <strong>Zero Telemetry &amp; Local Execution Architecture</strong>:</p>
-      <ul>
-        <li><strong>100% Offline &amp; Local Processing:</strong> All application functionality—including time rendering, audio analysis, MIDI synthesis, PDF manipulation, and video processing—runs entirely on your local CPU and GPU. Your files, documents, audio recordings, and media never leave your computer.</li>
-        <li><strong>No Analytics or Tracking SDKs:</strong> We do not include third-party tracking libraries, advertising SDKs, behavioral analytics (e.g. Google Analytics, Mixpanel), or user profiling tools in any of our binaries.</li>
-        <li><strong>No Background Network Transmission:</strong> Our desktop applications do not transmit usage telemetry, crash logs, device fingerprints, or IP addresses to any remote server during operation.</li>
-        <li><strong>Local Configuration Storage:</strong> User preferences are stored strictly on your local disk in standard application data directories and are never synchronized to any cloud database.</li>
-      </ul>
-
-      <h2>3. Information We Do NOT Collect</h2>
-      <p>To eliminate any ambiguity, our software applications do <strong>NOT</strong> collect, store, sell, or share:</p>
-      <ul>
-        <li>Your name, email address, postal address, or physical location.</li>
-        <li>Your hardware serial numbers, MAC addresses, or biometric data.</li>
-        <li>Content from your documents, PDFs, audio tracks, MIDI scores, or video files.</li>
-        <li>Keystrokes, mouse movements, or application usage duration.</li>
-        <li>Browsing history or data from other installed software.</li>
-      </ul>
-
-      <h2>4. Downloads Portal &amp; Web Infrastructure (download.amsol.ca)</h2>
-      <p>When you visit our public download portal at <a href="https://download.amsol.ca">https://download.amsol.ca</a>:</p>
-      <ul>
-        <li><strong>Web Server Access Logs:</strong> Server logs record IP addresses and user agents solely for DDoS protection and performance, and are purged within 30 days.</li>
-        <li><strong>No Tracking Cookies:</strong> The download portal does not use tracking cookies or marketing pixels.</li>
-        <li><strong>Local UI Preferences:</strong> The website utilizes browser <code>localStorage</code> strictly to remember your Dark/Light theme preference.</li>
-      </ul>
-
-      <h2>5. Open Source Transparency &amp; Code Signing (SignPath Foundation)</h2>
-      <p>Advanced Management Solutions is committed to verifiable open-source software integrity:</p>
-      <div class="policy-callout">
-        <p><strong>🔒 Security &amp; Authenticity Notice:</strong> This project uses <a href="https://signpath.org/" target="_blank" rel="noopener">SignPath Foundation</a> for secure code signing.</p>
-      </div>
-      <ul>
-        <li><strong>Public Source Code:</strong> Our application build specifications and distribution repositories are openly maintained on GitHub at <a href="https://github.com/alaahadyhostinger/download" target="_blank" rel="noopener">https://github.com/alaahadyhostinger/download</a>.</li>
-        <li><strong>Cryptographic SHA-256 Checksums:</strong> We publish SHA-256 cryptographic hashes for all distribution packages and binaries on our website.</li>
-        <li><strong>Digital Code Signing:</strong> Our executable binaries are digitally code-signed via SignPath Foundation.</li>
-      </ul>
-
-      <h2>6. International Privacy Compliance (GDPR, CCPA, PIPEDA &amp; COPPA)</h2>
-      <p>We comply fully with GDPR, CCPA, PIPEDA, and COPPA through complete data minimization and local processing.</p>
-
-      <h2>7. Contact &amp; Publisher Information</h2>
-      <div class="policy-callout">
-        <p><strong>Advanced Management Solutions (AMSOL)</strong><br>
-        <strong>Official Website:</strong> <a href="https://amsol.ca">https://amsol.ca</a><br>
-        <strong>Download &amp; Documentation Portal:</strong> <a href="https://download.amsol.ca">https://download.amsol.ca</a><br>
-        <strong>Privacy Inquiries &amp; Support:</strong> <a href="mailto:privacy@amsol.ca">privacy@amsol.ca</a> &middot; <a href="mailto:support@amsol.ca">support@amsol.ca</a><br>
-        <strong>Location:</strong> Canada</p>
-      </div>
-
-      <p style="margin-top: 28px;">
-        <a href="https://download.amsol.ca/" class="btn is-primary" style="display: inline-flex; align-items: center; gap: 8px;">
-          <span>&larr; Return to Downloads</span>
-        </a>
-      </p>
-    </article>
-
-  </div>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <p class="copyright">
-      &copy; <span id="year">2026</span> Advanced Management Solutions &middot;
-      <a href="https://amsol.ca">amsol.ca</a>
-    </p>
-    <nav class="footer-links" aria-label="Footer links">
-      <a href="https://download.amsol.ca/">Downloads</a>
-      <a href="privacy.html" style="color: var(--accent); font-weight: 600;">Privacy Policy</a>
-      <a href="https://github.com/alaahadyhostinger/magicpdf/releases">Magic PDF releases</a>
-      <a href="https://github.com/alaahadyhostinger/magicvideo/releases">Magic Video releases</a>
-      <a href="https://github.com/alaahadyhostinger/download">GitHub Portal</a>
+    <nav class="footer-links" aria-label="Footer legal and navigation links">
+      <a href="https://download.amsol.ca/" data-i18n="navDownloads">Downloads</a>
+      <a href="terms.html" data-i18n="navTerms">Terms</a>
+      <a href="privacy.html" data-i18n="navPrivacy">Privacy</a>
+      <a href="cookies.html" data-i18n="navCookies">Cookies</a>
+      <a href="accessibility.html" data-i18n="navAccessibility">Accessibility</a>
+      <a href="disclaimer.html" data-i18n="navDisclaimer">Disclaimer</a>
+      <a href="https://github.com/alaahadyhostinger/download/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://amsol.ca" target="_blank" rel="noopener">AMSOL.ca</a>
     </nav>
+
+    <div class="footer-controls">
+      <div class="theme-swatches"><span class="theme-swatches-label" id="ftr-theme-label" data-i18n="themeLabel">THEME</span><div class="theme-swatches-row" role="radiogroup" aria-labelledby="ftr-theme-label"><button type="button" role="radio" aria-checked="false" aria-label="Ocean" title="Ocean" class="theme-swatch" data-set-theme="ocean" style="--sw-from:#a9c8ff;--sw-to:#2563eb;"></button><button type="button" role="radio" aria-checked="false" aria-label="Midnight" title="Midnight" class="theme-swatch" data-set-theme="midnight" style="--sw-from:#5b5fc7;--sw-to:#1e1b4b;"></button><button type="button" role="radio" aria-checked="false" aria-label="Sunset" title="Sunset" class="theme-swatch" data-set-theme="sunset" style="--sw-from:#ffc49b;--sw-to:#ea580c;"></button><button type="button" role="radio" aria-checked="false" aria-label="Graphite" title="Graphite" class="theme-swatch" data-set-theme="graphite" style="--sw-from:#6b7280;--sw-to:#1f2937;"></button><button type="button" role="radio" aria-checked="false" aria-label="Evergreen" title="Evergreen" class="theme-swatch" data-set-theme="evergreen" style="--sw-from:#a7e3b9;--sw-to:#15803d;"></button><button type="button" role="radio" aria-checked="false" aria-label="Orchid" title="Orchid" class="theme-swatch" data-set-theme="orchid" style="--sw-from:#f0abfc;--sw-to:#9333ea;"></button></div></div>
+      <select id="lang-select-footer" class="portal-select ams-lang-select" aria-label="Select Language">
+        <option value="en">English</option>
+        <option value="fr">Français</option>
+        <option value="es">Español</option>
+        <option value="de">Deutsch</option>
+        <option value="it">Italiano</option>
+        <option value="ar">العربية</option>
+      </select>
+    </div>
   </div>
 </footer>
-
 <script src="assets/js/main.js"></script>
 </body>
 </html>
