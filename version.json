@@ -10,15 +10,15 @@
         "url": "https://download.amsol.ca/magicip-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicip-setup-latest.zip",
         "filename": "magicip-setup-latest.zip",
-        "size": 117453097,
-        "sha256": "1ecc9e8fc8eb11a4f70d8014261ce8171cfcae9ddca895012ce12eeb37670db6"
+        "size": 117455421,
+        "sha256": "c71d7c2216d60a5e4e6e5606199b9b4dfd5b29cee2ca5d1013be3b49c0f77688"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicip-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicip-latest.zip",
         "filename": "magicip-latest.zip",
-        "size": 117401529,
-        "sha256": "563a683850f43ce6ee731da541fa8549f0f358d31198740a72190b5df195365b"
+        "size": 117403853,
+        "sha256": "7a0cd57eb3a0421cf99ba2310695f90611b2a837757cda13b29a9e4bc919297f"
       },
       "published": "2026-12-23",
       "description": "Local Network Discovery, Native Windows Wi-Fi Analyzer, Website & TLS Monitor, DNS Lab & Website Security Intelligence."
@@ -30,15 +30,15 @@
         "url": "https://download.amsol.ca/magicmusic-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmusic-setup-latest.zip",
         "filename": "magicmusic-setup-latest.zip",
-        "size": 109994721,
-        "sha256": "efa2180d12915a6a1f0476b1376a72c1fd7d2daa4a19be20ae3cd72a71660593"
+        "size": 110000293,
+        "sha256": "facc93acb4f9ae4f0d1b561c520ccf0407e47bc07cc3c26a75b7906bae3b921e"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicmusic-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmusic-latest.zip",
         "filename": "magicmusic-latest.zip",
-        "size": 109850818,
-        "sha256": "8b58ae2fae0b21940574f6a629c58c316cf8d0d37b855456160f17ca3a24cd67"
+        "size": 109856391,
+        "sha256": "3aa9539570c85d4d13986f7a9fa6a40e0b04b3f1c9e304beaf57f0c77131e8c8"
       },
       "published": "2026-12-23",
       "description": "Multi-Engine Desktop Synthesizer, 6-Op Dexed FM, Surge XT, Vital, u-he, TAL & 24 Free Plugins Workstation."
@@ -50,15 +50,15 @@
         "url": "https://download.amsol.ca/magiccourier-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiccourier-setup-latest.zip",
         "filename": "magiccourier-setup-latest.zip",
-        "size": 79355849,
-        "sha256": "7543cf4d6fd05df68b5bc60c0e632db0c7fd79c16c35bd892d7d355f9346e825"
+        "size": 79357746,
+        "sha256": "bfa7447053ef15a1549040c1963d1ae01bb42edd0595bbab762c5ccf57acbc87"
       },
       "portable": {
         "url": "https://download.amsol.ca/magiccourier-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiccourier-latest.zip",
         "filename": "magiccourier-latest.zip",
-        "size": 79224724,
-        "sha256": "ff8064590b8cb80d3427aeaeb3f59a3c51ec66c6cf2390f5768a26a5f068cc63"
+        "size": 79226620,
+        "sha256": "5c3f2b699f2488f7f793d802de67ef526af697ec9a0a30824324d1a8a94a74db"
       },
       "published": "2026-12-23",
       "description": "Automated Gmail IMAP Courier Invoice PDF Harvester, Multi-Format PDF Parser, Auto-Scheduler & Excel Sync."
@@ -71,14 +71,14 @@
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicnorton-setup-latest.zip",
         "filename": "magicnorton-setup-latest.zip",
         "size": 84029599,
-        "sha256": "8dbaa87429d515714109416aa79cb38bbe510ef85fcf06b828cf1a1355f39dc0"
+        "sha256": "9f20a8f032b98eb59edf9520fc5fb4d35c25cdf50e87d1af924ba5b325665b49"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicnorton-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicnorton-latest.zip",
         "filename": "magicnorton-latest.zip",
         "size": 83830462,
-        "sha256": "da44de339222361ca05919d945d6e3b4a0bc604ba2cb19be0d50591aec45504c"
+        "sha256": "2da44490b6efb3a707ba2e9c065aa6a1fafe3ca41ce35296772810dd7b32d667"
       },
       "published": "2026-12-23",
       "description": "Advanced Dual-Pane Commander File Manager, SHA-256 Folder Compare, 4-Mode Sync & Batch Studio."
@@ -90,15 +90,15 @@
         "url": "https://download.amsol.ca/magiclivecamera-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiclivecamera-setup-latest.zip",
         "filename": "magiclivecamera-setup-latest.zip",
-        "size": 213624102,
-        "sha256": "875cfc49bedc36be5ac6c8eff45758fbad1ef0d7333142b83867a1328f008f7a"
+        "size": 213624104,
+        "sha256": "83e9caced5571cf8d2bfad2a43f411b7f479e5f1b01a2a4e28b76a45bcdae9a0"
       },
       "portable": {
         "url": "https://download.amsol.ca/magiclivecamera-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiclivecamera-latest.zip",
         "filename": "magiclivecamera-latest.zip",
         "size": 213586852,
-        "sha256": "9f4cc7a35a7c2011b34f5386b0e716c738599604b8a1b7c6bfa259be821e156b"
+        "sha256": "bf1921c698d7b281d32cff9edcdae72ec8f88c2ebb5fac0936cff437c0c5a32c"
       },
       "published": "2026-12-23",
       "description": "Ontario Multi-Camera Live Highway & Arterial Traffic Monitor with 1\u201316 Feed CCTV Video Wall."
@@ -110,15 +110,15 @@
         "url": "https://download.amsol.ca/magicsudoku-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicsudoku-setup-latest.zip",
         "filename": "magicsudoku-setup-latest.zip",
-        "size": 220535097,
-        "sha256": "aa3f4ea7d84aa92f1201ddf63b1f5be8814bfefecd559287f1f843b9790a64fd"
+        "size": 220535095,
+        "sha256": "a628bd90bd2c57557ba1a63c298fedce5a2da816856e7b618d246e4b64770ee1"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicsudoku-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicsudoku-latest.zip",
         "filename": "magicsudoku-latest.zip",
         "size": 220445557,
-        "sha256": "27ce1ff17d5992981b6a7d01218f279e573431f851a1513fb065bf90512b7008"
+        "sha256": "90c4e656fae930ddd11ae0afcab306fe362daf25a8033048e7bae59bcd4b58ed"
       },
       "published": "2026-12-23",
       "description": "Cognitive Logic & Chromatic Psychology Puzzle Suite with 6 AMS Themes, 16 MBTI Palettes & Symbol Modes.",
@@ -137,15 +137,15 @@
         "url": "https://download.amsol.ca/magicviewer-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicviewer-setup-latest.zip",
         "filename": "magicviewer-setup-latest.zip",
-        "size": 122047877,
-        "sha256": "c950eb89bf167dab642995a849017c25386a6f6392d45bc0b36d8bd5f0bd2e92"
+        "size": 122049715,
+        "sha256": "b5e390d92b07948bec6ac825f46b3d91cefd33495a6e17507638a56d4f5d742f"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicviewer-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicviewer-latest.zip",
         "filename": "magicviewer-latest.zip",
-        "size": 121955709,
-        "sha256": "d62de740b6367b99e10ecc35e60e793bfd1f672b2b187f7f85e59da45a4ddd35"
+        "size": 121957548,
+        "sha256": "41a9e858693a1e05d0b33abc263eb08d660c26955e8f5b409f940c2841537106"
       },
       "published": "2026-12-23",
       "description": "Universal CAD, CNC G-Code Toolpath, Vector & Document Inspection Studio."
@@ -157,15 +157,15 @@
         "url": "https://download.amsol.ca/magiccarve-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiccarve-setup-latest.zip",
         "filename": "magiccarve-setup-latest.zip",
-        "size": 168268567,
-        "sha256": "754f46b8c92427b4d8bfa805378d5b0482fec85bc611f4c88d31c36b386b6e7e"
+        "size": 168268626,
+        "sha256": "001e33dc6da3010fdbeb7a1ee7bf137672609532ab746ac95ade8c0e29c81b9f"
       },
       "portable": {
         "url": "https://download.amsol.ca/magiccarve-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magiccarve-latest.zip",
         "filename": "magiccarve-latest.zip",
-        "size": 168087014,
-        "sha256": "c0a981beaa38ed1b9850d0206d76d73cfea3543f8053b2130eb9311ef6ab1ac3"
+        "size": 168087072,
+        "sha256": "d871e57c67cf845cc75a64ef4b548bd24199ec7b53ca5dd0b43a73ed8b8ff122"
       },
       "published": "2026-12-23",
       "description": "WoodArt CAM Studio \u2014 Professional CAD/CAM Software for Woodworking, Laser Cutting & CNC Routers."
@@ -177,15 +177,15 @@
         "url": "https://download.amsol.ca/magicstat-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicstat-setup-latest.zip",
         "filename": "magicstat-setup-latest.zip",
-        "size": 119522371,
-        "sha256": "14a9bc8845d931e076b78469b53207c1fed5fd53b677dbc949186f62f6ce720e"
+        "size": 119526971,
+        "sha256": "03430f8df8ac0d306c0dfea31b618906635406858557133cdf7b8aa161f3bf4b"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicstat-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicstat-latest.zip",
         "filename": "magicstat-latest.zip",
-        "size": 119488298,
-        "sha256": "6b51dbc20fe38666cc280b38464b28169085c9a592aac5211a2e3986d47bb128"
+        "size": 119492898,
+        "sha256": "16fb3d31c9a2ec3fd3a10a627943179d211651cd7b029565b076d6a8a4e49e0b"
       },
       "published": "2026-12-23",
       "description": "Desktop Statistical Analysis Studio, Quality SPC/MSA Lab, DoE Optimizer & Research Suite."
@@ -197,15 +197,15 @@
         "url": "https://download.amsol.ca/magicwatch-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicwatch-setup-latest.zip",
         "filename": "magicwatch-setup-latest.zip",
-        "size": 47851038,
-        "sha256": "9262a967d3af7d03511649de636f1fe44f781871bbaa9672828693555bfe68a6"
+        "size": 47856852,
+        "sha256": "90a27529f3ea76a6e076d665242c42dd1ec56698dbc3ec9812f9a134cfc9eb84"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicwatch-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicwatch-latest.zip",
         "filename": "magicwatch-latest.zip",
-        "size": 47842904,
-        "sha256": "4a025ad3b0226de7a13aaa26893ef87a9108a07aca8b99443a35027c5fe40aa2"
+        "size": 47848718,
+        "sha256": "b21189b0c1560a813512a6414f8a51b8752f1a80ee7df013cb193d5afc9350d2"
       },
       "published": "2026-12-23",
       "description": "Pro-grade Desktop Gadget Watch with Luxury Visual Alerts & Theme Studio."
@@ -217,15 +217,15 @@
         "url": "https://download.amsol.ca/magicmidi-setup-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmidi-setup-latest.zip",
         "filename": "magicmidi-setup-latest.zip",
-        "size": 101308919,
-        "sha256": "b6df8c1428bdef5d78c78fe2d19b7dbe89dac3ca232c8e5ca40ed738710047b6"
+        "size": 101311982,
+        "sha256": "2c298b13ffcb470a045284fd0a57a028ed152a176fdf6050e5994ea3ac2fa0f3"
       },
       "portable": {
         "url": "https://download.amsol.ca/magicmidi-latest.zip",
         "github_release_url": "https://github.com/alaahadyhostinger/download/releases/download/v2.0.0/magicmidi-latest.zip",
         "filename": "magicmidi-latest.zip",
-        "size": 101300785,
-        "sha256": "a7e2bb807706a6e08cf5ab04690d58ac2979eec0cbe30d44f4c33fc7c8b1b049"
+        "size": 101303848,
+        "sha256": "b95c0d9ca7a90e3af645450e60a87d52f387933fd0b79e30eb341f42fd8cdd60"
       },
       "published": "2026-12-23",
       "description": "Desktop MIDI Studio, 16-Channel (25-Instrument) AI Audio-to-MIDI Splitter, Western Modes & Arabic Maqamat."
