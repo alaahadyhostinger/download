@@ -63,10 +63,6 @@
         Professional Windows &amp; Mobile software suites engineered by Advanced Management Solutions (AMSOL) &mdash; 100% local execution, fast, and zero telemetry.
       </p>
       <div class="security-badge">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
-        <span><span data-i18n="signpathText">This project uses</span> <a href="https://signpath.org/" target="_blank" rel="noopener">SignPath Foundation</a> <span data-i18n="signpathSuffix">for secure code signing.</span></span>
-      </div>
-      <div class="security-badge" style="margin-top: 10px;">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm4 18H6V4h7v5h5v11z"/></svg>
         <span><span data-i18n="licensePrefix">Open-source software licensed under</span> <a href="LICENSE.txt">Apache License 2.0</a> &middot; <a href="NOTICE.txt">NOTICE</a></span>
       </div>
@@ -837,11 +833,8 @@
 
     <section class="advisory">
       <h2 data-i18n="securityTitle">Security &amp; Cryptographic SHA-256 Verification</h2>
-      <p class="signpath-note">
-        <strong>🛡️ Code Signing Notice:</strong> This project uses <a href="https://signpath.org/" target="_blank" rel="noopener">SignPath Foundation</a> for secure code signing.
-      </p>
       <p data-i18n="smartscreenNote">
-        While our signing pipeline is being finalized with the Certificate Authority, Windows SmartScreen may show an “unrecognised publisher” notification &mdash; choose <strong>More info &rarr; Run anyway</strong>.
+        Because direct-download Windows builds are currently unsigned open-source packages, Windows SmartScreen may show an “unrecognised publisher” notification &mdash; verify the SHA-256 checksum below, then choose <strong>More info &rarr; Run anyway</strong>.
       </p>
       <p class="verify-intro" data-i18n="verifyIntro">
         You can independently verify that any downloaded package matches our official build by checking its SHA-256 cryptographic fingerprint:

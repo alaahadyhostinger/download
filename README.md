@@ -2,8 +2,6 @@
 
 Official distribution portal for **Advanced Management Solutions (AMSOL)** desktop & mobile software, served live at [https://download.amsol.ca](https://download.amsol.ca).
 
-> **Security & Code Signing:** This project uses [SignPath Foundation](https://signpath.org/) for secure code signing.
->
 > **License:** All AMSOL applications distributed on this portal are licensed under the **[Apache License, Version 2.0](LICENSE)** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Published Applications & Direct Downloads
